@@ -1,5 +1,5 @@
 一： 块设备驱动注册与注销
-   块设备驱动中的第1个工作通常是注册它们自己到内核，完成这个任务的函数是register_blkdev()，其原型为：
+    块设备驱动中的第1个工作通常是注册它们自己到内核，完成这个任务的函数是register_blkdev()，其原型为：
 
 `int register_blkdev(unsigned int major, const char *name);`
 
